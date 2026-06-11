@@ -1,0 +1,14 @@
+{
+  "name": "my-stock-team-marketplace",
+  "owner": {
+    "name": "juyeong.lee1"
+  },
+  "description": "주식 리서치 에이전트 팀 플러그인 카탈로그 — 종목 분석부터 PPTX 리포트까지 (학습용)",
+  "plugins": [
+    {
+      "name": "my-stock-team",
+      "source": "./",
+      "description": "주식 리서치 에이전트 팀 (펀더멘털·기술·뉴스·리스크·검증) + PPTX 리포트 스킬 + /research 파이프라인 커맨드"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "my-stock-team",
+  "version": "1.0.0",
+  "description": "종목명 입력으로 애널리스트 에이전트 4종이 협업 리서치를 수행하고, 검증 에이전트 통과 후 PPTX 리포트로 내보내는 주식 분석 팀 플러그인 (단기 트레이딩 관점, 학습용)",
+  "author": {
+    "name": "juyeong.lee1"
+  },
+  "keywords": ["stock", "research", "dart", "pptx", "korean-equity"]
+}
